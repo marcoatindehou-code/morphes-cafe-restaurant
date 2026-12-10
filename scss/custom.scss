@@ -1,0 +1,141 @@
+// ==========================================================
+// Charte graphique de Morphe's (Bootstrap 5.3 + Sass)
+// 1) on déclare nos variables  2) on importe Bootstrap, qui les utilise.
+// Bootstrap déclare ses variables avec !default : elles ne s'appliquent
+// que si on ne les a pas déjà définies avant l'import.
+// ==========================================================
+
+// --- Nos couleurs ---
+$terracotta: #B4472A;   // couleur principale
+$olive:      #5B6B3A;   // couleur secondaire
+$brun:       #3E2A1F;   // texte et fond du bandeau
+$creme:      #FAF5EC;   // fond du site
+$sable:      #F1E7D6;   // zones claires (navbar, sections)
+
+// --- Rôles Bootstrap (btn-primary, text-primary, bg-dark...) ---
+$primary:   $terracotta;
+$secondary: $olive;
+$light:     $sable;
+$dark:      $brun;
+
+// --- Page en mode clair ---
+$body-bg:          $creme;
+$body-color:       $brun;
+$body-tertiary-bg: $sable;
+$link-color:       $terracotta;
+$link-hover-color: #8F3620;
+
+// --- Page en mode sombre (bascule du kit : data-bs-theme="dark") ---
+$body-bg-dark:          #241913;
+$body-color-dark:       $sable;
+$body-tertiary-bg-dark: #2E2119;
+$link-color-dark:       #E8A58F;
+$link-hover-color-dark: #F3C3B3;
+
+// --- Typographie (polices chargées dans le <head> des pages) ---
+$font-family-sans-serif: "Lato", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+$headings-font-family:   "Playfair Display", Georgia, "Times New Roman", serif;
+$headings-font-weight:   700;
+$line-height-base:       1.6;
+
+// --- Formes ---
+$border-radius:     .75rem;
+$border-radius-lg:  1rem;
+$btn-border-radius: 50rem;      // boutons en forme de pilule
+$card-border-color: #E4D6BF;
+
+// --- Tout Bootstrap, calculé avec nos variables ---
+@import "bootstrap/scss/bootstrap";
+
+// ==========================================================
+// CSS ajouté : volontairement minimal (3 règles)
+// ==========================================================
+
+// Bandeau d'accueil : fond brun, texte blanc (contraste élevé)
+.hero {
+  background: linear-gradient(135deg, $brun 0%, #5A3A28 100%);
+}
+.hero img {
+  box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, .35);
+}
+
+// Bouton clair du bandeau, construit avec les variables propres aux boutons Bootstrap
+.btn-brand {
+  --bs-btn-color: #{$brun};
+  --bs-btn-bg: #{$sable};
+  --bs-btn-border-color: #{$sable};
+  --bs-btn-hover-color: #{$brun};
+  --bs-btn-hover-bg: #fff;
+  --bs-btn-hover-border-color: #fff;
+  --bs-btn-active-color: #{$brun};
+  --bs-btn-active-bg: #fff;
+  --bs-btn-active-border-color: #fff;
+}
+
+// Nom du restaurant dans la navbar : police des titres
+.navbar-brand {
+  font-family: $headings-font-family;
+  font-size: 1.5rem;
+}
+
+// ==========================================================
+// Finitions : relief, survol et bouton de thème
+// ==========================================================
+
+// Fine ligne de couleur sous la navbar
+.navbar {
+  border-bottom: .2rem solid $terracotta;
+}
+
+// Cartes : légère ombre, prix dans la couleur des liens (lisible en clair et en sombre)
+.card {
+  box-shadow: $box-shadow-sm;
+}
+.card-text strong {
+  color: var(--bs-link-color);
+}
+.card .ratio {
+  overflow: hidden;
+  border-top-left-radius: var(--bs-card-inner-border-radius);
+  border-top-right-radius: var(--bs-card-inner-border-radius);
+}
+
+// Animations au survol, désactivées pour les personnes qui les refusent
+@media (prefers-reduced-motion: no-preference) {
+  .card { transition: transform .2s ease, box-shadow .2s ease; }
+  .card:hover { transform: translateY(-.25rem); box-shadow: $box-shadow; }
+  .card .card-img-top { transition: transform .4s ease; }
+  .card:hover .card-img-top { transform: scale(1.05); }
+}
+
+// Bouton clair/sombre : couleurs reprises du thème actif (lisible dans les deux modes)
+#basculeTheme {
+  --bs-btn-color: var(--bs-body-color);
+  --bs-btn-border-color: var(--bs-body-color);
+  --bs-btn-hover-color: var(--bs-body-bg);
+  --bs-btn-hover-bg: var(--bs-body-color);
+  --bs-btn-hover-border-color: var(--bs-body-color);
+  --bs-btn-active-color: var(--bs-body-bg);
+  --bs-btn-active-bg: var(--bs-body-color);
+  --bs-btn-active-border-color: var(--bs-body-color);
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+// Cercle d'icône de la section « Pourquoi Morphe's »
+.icone-rond {
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+// Petit trait de couleur sous les titres de section centrés
+h2.text-center::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: .25rem;
+  margin: .6rem auto 0;
+  background: $terracotta;
+  border-radius: 1rem;
+}

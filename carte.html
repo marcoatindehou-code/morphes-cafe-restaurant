@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="La carte de Morphe's : cafés et boissons fraîches, plats maison et desserts. Prix en FCFA.">
+  <title>La carte | Morphe's Café &amp; Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="css/custom.css" rel="stylesheet">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="visually-hidden-focusable btn btn-light position-absolute m-2" href="#contenu">Aller au contenu principal</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-primary d-flex align-items-center gap-2" href="index.html">
+          <img src="img/logo.png" alt="" width="32" height="32">
+          Morphe's
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Afficher le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="carte.html">La carte</a></li>
+            <li class="nav-item"><a class="nav-link" href="a-propos.html">À propos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Réserver</a></li>
+          </ul>
+          <button id="basculeTheme" class="btn btn-outline-secondary btn-sm ms-lg-3" type="button" aria-pressed="false">
+            Mode sombre
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="py-5">
+      <div class="container">
+        <h1 class="text-center mb-2">La carte</h1>
+        <p class="lead text-center mb-5">Tout est préparé sur place. Prix en FCFA.</p>
+
+        <h2 class="mb-4">Boissons</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mb-5">
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/espresso.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Espresso avec une crème dorée dans une tasse blanche"></div><div class="card-body"><h3 class="card-title h5">Espresso</h3><p class="card-text mb-0">Court et intense. <strong>800 FCFA</strong></p></div></article></div>
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/cappuccino.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Cappuccino avec un cœur en mousse de lait"></div><div class="card-body"><h3 class="card-title h5">Cappuccino</h3><p class="card-text mb-0">Espresso et mousse de lait. <strong>1 500 FCFA</strong></p></div></article></div>
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/latte-glace.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Latte glacé en verre haut avec glaçons et paille"></div><div class="card-body"><h3 class="card-title h5">Latte glacé</h3><p class="card-text mb-0">Café, lait froid et glaçons. <strong>2 000 FCFA</strong></p></div></article></div>
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/jus-orange.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Verre de jus d'orange pressé avec des tranches d'orange"></div><div class="card-body"><h3 class="card-title h5">Jus d'orange pressé</h3><p class="card-text mb-0">Pressé à la commande. <strong>1 500 FCFA</strong></p></div></article></div>
+        </div>
+
+        <h2 class="mb-4">Plats</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mb-5">
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/burger.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Burger maison avec cheddar fondu et frites"></div><div class="card-body"><h3 class="card-title h5">Burger maison</h3><p class="card-text mb-0">Steak, cheddar, oignons caramélisés. <strong>4 500 FCFA</strong></p></div></article></div>
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/salade.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Salade de poulet grillé, avocat et tomates"></div><div class="card-body"><h3 class="card-title h5">Salade fraîcheur</h3><p class="card-text mb-0">Poulet, avocat, tomates. <strong>4 000 FCFA</strong></p></div></article></div>
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/spaghetti.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Assiette de spaghetti à la sauce bolognaise"></div><div class="card-body"><h3 class="card-title h5">Spaghetti bolognaise</h3><p class="card-text mb-0">Sauce à la viande, parmesan. <strong>4 000 FCFA</strong></p></div></article></div>
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/poulet-grille.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Poulet grillé accompagné de légumes rôtis"></div><div class="card-body"><h3 class="card-title h5">Poulet grillé</h3><p class="card-text mb-0">Légumes de saison. <strong>5 000 FCFA</strong></p></div></article></div>
+        </div>
+
+        <h2 class="mb-4">Douceurs</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/croissant.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Croissant doré coupé en deux"></div><div class="card-body"><h3 class="card-title h5">Croissant au beurre</h3><p class="card-text mb-0">Feuilleté et croustillant. <strong>700 FCFA</strong></p></div></article></div>
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/cheesecake.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Part de cheesecake au coulis de fruits rouges"></div><div class="card-body"><h3 class="card-title h5">Cheesecake</h3><p class="card-text mb-0">Coulis de fruits rouges. <strong>2 500 FCFA</strong></p></div></article></div>
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/pancakes.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Pile de pancakes au sirop d'érable et aux fruits"></div><div class="card-body"><h3 class="card-title h5">Pancakes</h3><p class="card-text mb-0">Sirop d'érable, fruits frais. <strong>2 500 FCFA</strong></p></div></article></div>
+          <div class="col"><article class="card h-100"><div class="ratio ratio-4x3"><img src="img/fondant.jpg" class="card-img-top object-fit-cover" width="800" height="600" loading="lazy" alt="Fondant au chocolat au cœur coulant"></div><div class="card-body"><h3 class="card-title h5">Fondant au chocolat</h3><p class="card-text mb-0">Cœur coulant. <strong>3 000 FCFA</strong></p></div></article></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white pt-5 pb-3" data-bs-theme="dark">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="h4 mb-2">Morphe's</p>
+          <p class="mb-0">Café et restaurant : des cafés soignés le matin, une cuisine maison toute la journée.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2 class="h6 mb-3">Navigation</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="index.html" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">Accueil</a></li>
+            <li><a href="carte.html" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">La carte</a></li>
+            <li><a href="a-propos.html" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">À propos</a></li>
+            <li><a href="contact.html" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">Réserver</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2 class="h6 mb-3">Horaires</h2>
+          <ul class="list-unstyled mb-0">
+            <li>Lundi au samedi : 7 h 30 – 22 h</li>
+            <li>Dimanche : 9 h – 16 h</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h2 class="h6 mb-3">Nous trouver</h2>
+          <address class="mb-0">
+            12 rue des Manguiers<br>
+            <a href="tel:+2290149431012" class="link-light link-underline-opacity-0 link-underline-opacity-100-hover">+229 01 49 43 10 12</a>
+          </address>
+        </div>
+      </div>
+      <hr class="my-4 opacity-25">
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small">
+        <p class="mb-0">© 2026 Morphe's Café &amp; Restaurant. Établissement fictif créé pour un projet pédagogique.</p>
+        <p class="mb-0"><a href="#contenu" class="link-light">Retour en haut</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
